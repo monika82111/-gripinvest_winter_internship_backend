@@ -1,0 +1,444 @@
+{"timestamp":"2025-09-06T16:52:25.356Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:52:25.408Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"52ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:52:55.496Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:52:55.501Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:53:25.578Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:53:25.581Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:53:55.644Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:53:55.648Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:54:25.754Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:54:25.761Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:54:55.914Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:54:55.922Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"8ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:55:20.242Z","level":"info","message":"Request started","method":"GET","url":"/api/health","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T16:55:20.249Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"7ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:55:20.365Z","level":"info","message":"Request started","method":"GET","url":"/favicon.ico","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T16:55:20.376Z","level":"info","message":"Request completed","method":"GET","url":"/favicon.ico","statusCode":404,"duration":"11ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:55:26.039Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:55:26.044Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:55:56.122Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:55:56.124Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:56:26.188Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:56:26.191Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:56:56.309Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:56:56.314Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:57:26.382Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:57:26.384Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:57:56.485Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:57:56.489Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:58:26.570Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:58:26.573Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:58:36.059Z","level":"info","message":"Request started","method":"GET","url":"/","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T16:58:36.060Z","level":"info","message":"Request completed","method":"GET","url":"/","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:58:50.246Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:58:50.240Z","level":"info","message":"Request started","method":"GET","url":"/api/health","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T16:58:56.664Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:58:56.669Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:59:26.757Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T16:59:26.762Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:59:56.953Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T16:59:56.948Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:00:27.047Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:00:27.051Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:00:57.137Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:00:57.140Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:01:27.219Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:01:27.222Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:01:57.305Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:01:57.308Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:16.272Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:16.274Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:16.564Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:16.565Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:16.788Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:16.787Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:17.018Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:17.019Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:17.225Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:17.224Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:17.450Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:17.451Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:18.459Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:18.460Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:18.725Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:18.725Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"0ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:19.111Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:19.112Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:19.278Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:19.279Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"1ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:19.667Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/strength","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:19.667Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/strength","statusCode":200,"duration":"0ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:21.199Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/signup","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:21.290Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/signup","statusCode":201,"duration":"91ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:27.412Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:02:27.415Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:39.383Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/request-otp","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:40.862Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/request-otp","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:02:43.150Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/request-otp","statusCode":200,"duration":"3767ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:43.772Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/request-otp","statusCode":200,"duration":"2910ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:02:57.559Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:02:57.563Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:10.732Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/password/reset","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:10.830Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/password/reset","statusCode":200,"duration":"98ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:19.371Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:19.484Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/login","statusCode":401,"duration":"114ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:27.675Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:03:27.678Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:28.492Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.554Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/login","statusCode":200,"duration":"62ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:28.561Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.568Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":200,"duration":"7ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:28.613Z","level":"info","message":"Request started","method":"GET","url":"/api/products","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.616Z","level":"info","message":"Request started","method":"GET","url":"/api/products/recommendations","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.622Z","level":"info","message":"Request completed","method":"GET","url":"/api/products","statusCode":200,"duration":"9ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:28.623Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.628Z","level":"info","message":"Request completed","method":"GET","url":"/api/products/recommendations","statusCode":200,"duration":"12ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:28.634Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":304,"duration":"11ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:28.643Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:28.652Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","statusCode":200,"duration":"9ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:40.231Z","level":"info","message":"Request started","method":"POST","url":"/api/investments","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:40.248Z","level":"info","message":"Request completed","method":"POST","url":"/api/investments","statusCode":201,"duration":"17ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:40.257Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:40.263Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","statusCode":200,"duration":"6ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:50.725Z","level":"info","message":"Request started","method":"POST","url":"/api/investments","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:50.741Z","level":"info","message":"Request completed","method":"POST","url":"/api/investments","statusCode":201,"duration":"16ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:50.749Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:50.753Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","statusCode":200,"duration":"4ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:53.948Z","level":"info","message":"Request started","method":"GET","url":"/api/products","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:53.953Z","level":"info","message":"Request completed","method":"GET","url":"/api/products","statusCode":304,"duration":"5ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:56.516Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:56.519Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":200,"duration":"3ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:56.527Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:56.533Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","statusCode":304,"duration":"6ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:57.773Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:03:57.777Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:03:59.383Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:59.387Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":304,"duration":"4ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:03:59.394Z","level":"info","message":"Request started","method":"GET","url":"/api/logs/user/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:03:59.399Z","level":"info","message":"Request completed","method":"GET","url":"/api/logs/user/40af2293-8b43-11f0-a508-0242ac120002","statusCode":200,"duration":"5ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:01.895Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:01.898Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":304,"duration":"3ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:03.640Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:03.641Z","level":"info","message":"Request started","method":"GET","url":"/api/products","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:03.643Z","level":"info","message":"Request started","method":"GET","url":"/api/products/recommendations","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:03.646Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":304,"duration":"6ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:03.647Z","level":"info","message":"Request completed","method":"GET","url":"/api/products","statusCode":304,"duration":"6ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:03.648Z","level":"info","message":"Request completed","method":"GET","url":"/api/products/recommendations","statusCode":304,"duration":"5ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:03.656Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:03.668Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/40af2293-8b43-11f0-a508-0242ac120002","statusCode":304,"duration":"12ms","userId":"40af2293-8b43-11f0-a508-0242ac120002","error":null}
+{"timestamp":"2025-09-06T17:04:11.903Z","level":"info","message":"Request started","method":"POST","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.132Z","level":"info","message":"Request completed","method":"POST","url":"/api/auth/login","statusCode":200,"duration":"229ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:04:12.153Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.141Z","level":"info","message":"Request started","method":"GET","url":"/api/auth/me","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.145Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":200,"duration":"4ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.161Z","level":"info","message":"Request completed","method":"GET","url":"/api/auth/me","statusCode":304,"duration":"8ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.166Z","level":"info","message":"Request started","method":"GET","url":"/api/products/recommendations","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.168Z","level":"info","message":"Request started","method":"GET","url":"/api/products","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.170Z","level":"info","message":"Request completed","method":"GET","url":"/api/products/recommendations","statusCode":304,"duration":"4ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.172Z","level":"info","message":"Request completed","method":"GET","url":"/api/products","statusCode":304,"duration":"4ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.181Z","level":"info","message":"Request started","method":"GET","url":"/api/investments/portfolio/admin-1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.185Z","level":"info","message":"Request completed","method":"GET","url":"/api/investments/portfolio/admin-1","statusCode":304,"duration":"4ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.200Z","level":"info","message":"Request started","method":"GET","url":"/api/admin/stats","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.202Z","level":"info","message":"Request started","method":"GET","url":"/api/admin/users","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.204Z","level":"info","message":"Request started","method":"GET","url":"/api/admin/analytics","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:12.209Z","level":"info","message":"Request completed","method":"GET","url":"/api/admin/users","statusCode":200,"duration":"7ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.216Z","level":"info","message":"Request completed","method":"GET","url":"/api/admin/stats","statusCode":200,"duration":"16ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:12.222Z","level":"info","message":"Request completed","method":"GET","url":"/api/admin/analytics","statusCode":200,"duration":"18ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:27.876Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:04:27.879Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:04:44.938Z","level":"info","message":"Request started","method":"GET","url":"/api/products","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:44.940Z","level":"info","message":"Request completed","method":"GET","url":"/api/products","statusCode":304,"duration":"2ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:46.516Z","level":"info","message":"Request started","method":"GET","url":"/api/logs/admin/investments","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","ip":"::ffff:172.18.0.1","userId":null}
+{"timestamp":"2025-09-06T17:04:46.520Z","level":"info","message":"Request completed","method":"GET","url":"/api/logs/admin/investments","statusCode":200,"duration":"4ms","userId":"admin-1","error":null}
+{"timestamp":"2025-09-06T17:04:57.964Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:04:57.967Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:05:28.084Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:05:28.087Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:05:58.167Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:05:58.169Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:06:28.270Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:06:28.275Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:06:58.342Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:06:58.345Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:07:28.428Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:07:28.431Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:07:58.535Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:07:58.539Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:08:28.621Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:08:28.625Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:08:58.725Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:08:58.729Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:09:28.805Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:09:28.807Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:09:58.906Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:09:58.909Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:10:29.258Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:10:29.262Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:10:59.343Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:10:59.346Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:11:29.432Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:11:29.435Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:11:59.556Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:11:59.559Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:12:29.654Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:12:29.658Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:12:59.719Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:12:59.723Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:13:29.787Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:13:29.791Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:13:59.874Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:13:59.876Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:14:29.965Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:14:29.969Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:15:00.037Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:15:00.040Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:15:30.101Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:15:30.103Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:16:00.176Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:16:00.179Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:16:30.251Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:16:30.254Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:17:00.354Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:17:00.357Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:17:30.447Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:17:30.452Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:18:00.529Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:18:00.531Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:18:30.600Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:18:30.602Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:19:00.679Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:19:00.681Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:19:30.759Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:19:30.763Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:20:00.853Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:20:00.856Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:20:30.977Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:20:30.980Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:21:01.045Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:21:01.048Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:21:31.163Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:21:31.165Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:22:01.259Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:22:01.262Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:22:31.342Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:22:31.346Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:23:01.448Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:23:01.452Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:23:31.541Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:23:31.544Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:24:01.647Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:24:01.653Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:24:31.757Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:24:31.762Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:25:01.857Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:25:01.860Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:25:31.924Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:25:31.928Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:26:02.034Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:26:02.040Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:26:32.113Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:26:32.116Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:27:02.180Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:27:02.184Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:27:32.248Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:27:32.251Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:28:02.342Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:28:02.345Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:28:32.425Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:28:32.428Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:29:02.537Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:29:02.542Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:29:32.629Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:29:32.633Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:30:02.706Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:30:02.710Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:30:32.790Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:30:32.793Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:31:02.866Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:31:02.869Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:31:32.944Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:31:32.947Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:32:03.005Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:32:03.008Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:32:33.078Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:32:33.081Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:33:03.158Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:33:03.160Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:33:33.223Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:33:33.226Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:34:03.300Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:34:03.303Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:34:33.372Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:34:33.375Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:35:03.432Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:35:03.435Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:35:33.512Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:35:33.515Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:36:03.579Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:36:03.581Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:36:33.640Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:36:33.642Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:37:03.709Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:37:03.713Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:37:33.797Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:37:33.800Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:38:03.877Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:38:03.880Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:38:33.949Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:38:33.952Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:39:04.018Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:39:04.022Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:39:34.137Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:39:34.141Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:40:04.281Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:40:04.286Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:40:34.357Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:40:34.360Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:41:04.439Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:41:04.442Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:41:34.526Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:41:34.529Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:42:04.625Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:42:04.629Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:42:34.708Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:42:34.711Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:43:04.791Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:43:04.794Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:43:34.858Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:43:34.861Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:44:04.932Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:44:04.935Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:44:35.030Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:44:35.035Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:45:05.127Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:45:05.132Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:45:35.219Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:45:35.222Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:46:05.316Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:46:05.320Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:46:35.415Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:46:35.418Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:47:05.517Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:47:05.521Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:47:35.593Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:47:35.595Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:48:05.692Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:48:05.695Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:48:35.796Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:48:35.798Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:49:05.902Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:49:05.906Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:49:36.017Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:49:36.020Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:50:06.111Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:50:06.115Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:50:36.188Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:50:36.191Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:51:06.291Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:51:06.294Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:51:36.366Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:51:36.369Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:52:06.476Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:52:06.480Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:52:36.565Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:52:36.568Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:53:06.636Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:53:06.639Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:53:36.726Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:53:36.729Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:54:06.797Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:54:06.800Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:54:36.878Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:54:36.881Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:55:06.943Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:55:06.946Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:55:37.017Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:55:37.020Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:56:07.090Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:56:07.093Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:56:37.188Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:56:37.193Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"5ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:57:07.277Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:57:07.280Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:57:37.361Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:57:37.364Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:58:07.431Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:58:07.434Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:58:37.495Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:58:37.497Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:59:07.592Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:59:07.596Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T17:59:37.688Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T17:59:37.692Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:00:07.770Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:00:07.774Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:00:37.855Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:00:37.859Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:01:07.943Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:01:07.947Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:01:38.019Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:01:38.022Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:02:08.098Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:02:08.101Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:02:38.168Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:02:38.171Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:03:08.236Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:03:08.238Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:03:38.304Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:03:38.314Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"10ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:04:08.379Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:04:08.381Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:04:38.441Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:04:38.444Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:05:08.509Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:05:08.511Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:05:38.571Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:05:38.573Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:06:08.634Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:06:08.637Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:06:38.701Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:06:38.704Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:07:08.760Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:07:08.762Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:07:38.829Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:07:38.831Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:08:08.893Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:08:08.895Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:08:38.977Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:08:38.980Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:09:09.047Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:09:09.049Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:09:39.109Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:09:39.111Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:10:09.231Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:10:09.235Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:10:39.304Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:10:39.306Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:11:09.365Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:11:09.368Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:11:39.432Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:11:39.434Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:12:09.497Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:12:09.500Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:12:39.561Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:12:39.564Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:13:09.626Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:13:09.628Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:13:39.696Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:13:39.699Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:14:09.755Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:14:09.758Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:14:39.812Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:14:39.815Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:15:09.874Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:15:09.878Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"4ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:15:39.960Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:15:39.963Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:16:10.020Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:16:10.023Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"3ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:16:40.077Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:16:40.079Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:17:10.132Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:17:10.134Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"2ms","userId":null,"error":null}
+{"timestamp":"2025-09-06T18:17:40.227Z","level":"info","message":"Request started","method":"GET","url":"/api/health","ip":"::1","userId":null}
+{"timestamp":"2025-09-06T18:17:40.232Z","level":"info","message":"Request completed","method":"GET","url":"/api/health","statusCode":200,"duration":"6ms","userId":null,"error":null}
