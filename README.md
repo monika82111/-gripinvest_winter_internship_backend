@@ -120,7 +120,7 @@ The database is automatically seeded with:
 ### Default Credentials
 
 - **Admin**: `admin@example.com` / `admin123`
-- **User**: `john@example.com` / `password123`
+- **User**: `m2802sharma567@gmail.com` / `Monika@2003`
 
 ### JWT Configuration
 
